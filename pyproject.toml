@@ -47,6 +47,7 @@ dev = [
 tf = [
     "tensorflow>=2.12",
     "keras>=3.13.1",
+    "numpy<2.6",
 ]
 viz = [
     "matplotlib>=3.5.0",
