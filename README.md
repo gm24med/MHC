@@ -68,6 +68,7 @@ uv pip install "mhc[tf]"
 
 ```python
 import torch
+import torch.nn as nn
 from mhc import MHCSequential
 
 # Create a model with mHC skip connections
@@ -76,7 +77,7 @@ model = MHCSequential([
     nn.ReLU(),
     nn.Linear(64, 64),
     nn.ReLU(),
-    nn.Linear(64, 32)
+    nn.Linear(64, 64)
 ], max_history=4, mode="mhc", constraint="simplex")
 
 # Use it like any PyTorch model
@@ -89,6 +90,7 @@ output = model(x)
 Transform any model to use mHC with one line:
 
 ```python
+import torch.nn as nn
 from mhc import inject_mhc
 import torchvision.models as models
 
