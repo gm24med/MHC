@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mhc"
-version = "0.5.5"
+version = "0.5.6"
 description = "Manifold-Constrained Hyper-Connections: Stable multi-history skip connections for deep neural networks."
 readme = "README.md"
 requires-python = ">=3.11"
